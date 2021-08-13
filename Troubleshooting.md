@@ -1,7 +1,6 @@
 - [Linux ホストの X11 サーバに接続できない](#linux-ホストの-x11-サーバに接続できない)
 - [Docker Content Trust エラーで起動できない](#docker-content-trust-エラーで起動できない)
 - [QEMU がロゴから先に進まない](#qemu-がロゴから先に進まない)
-
 - [VSCode に `A mount config is invalid` と怒られる]()
 
 ## Linux ホストの X11 サーバに接続できない
