@@ -40,6 +40,8 @@ $ docker run --rm -it --disable-content-trust=true ghcr.io/sarisia/mikanos /bin/
 root ➜ /home/vscode $
 ```
 
+> Thank you for reporting [@garunitule](https://github.com/garunitule) ([sarisia/mikanos-devcontainer#5](https://github.com/sarisia/mikanos-devcontainer/issues/5))
+
 ## QEMU がロゴから先に進まない
 
 たまに発生しますが, 原因はわかっていません.
@@ -58,4 +60,4 @@ Docker Desktop for Mac のファイル共有アローリストにディレクト
 
 [Docker Desktop ユーザマニュアル](https://docs.docker.com/docker-for-mac/#file-sharing) を参考にディレクトリを追加してください.
 
-> Thank you for reporting @nagashimam ([sarisia/mikanos-devcontainer#6](https://github.com/sarisia/mikanos-devcontainer/pull/6))
+> Thank you for reporting [@nagashimam](https://github.com/nagashimam) ([sarisia/mikanos-devcontainer#6](https://github.com/sarisia/mikanos-devcontainer/pull/6))
