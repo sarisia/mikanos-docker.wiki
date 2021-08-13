@@ -2,6 +2,8 @@
 - [Docker Content Trust エラーで起動できない](#docker-content-trust-エラーで起動できない)
 - [QEMU がロゴから先に進まない](#qemu-がロゴから先に進まない)
 
+- [VSCode に `A mount config is invalid` と怒られる]()
+
 ## Linux ホストの X11 サーバに接続できない
 
 このイメージはデフォルトで環境変数 `DISPLAY` を `host.docker.internal:0` に設定するため,
@@ -47,3 +49,14 @@ Docker コンテナを再作成することで復旧が可能です.
 
 devcontainer ([sarisia/mikanos-devcontainer](https://github.com/sarisia/mikanos-devcontainer)) の場合,
 VSCode コマンドパレット -> `Remote-Containers: Rebuild Container` を選択して Docker コンテナを再作成してください.
+
+
+# [devcontainer](https://github.com/sarisia/mikanos-devcontainer) 固有
+
+## VSCode に `A mount config is invalid` と怒られる
+
+Docker Desktop for Mac のファイル共有アローリストにディレクトリが追加されていない可能性があります.
+
+[Docker Desktop ユーザマニュアル](https://docs.docker.com/docker-for-mac/#file-sharing) を参考にディレクトリを追加してください.
+
+> Thank you for reporting @nagashimam ([sarisia/mikanos-devcontainer#6](https://github.com/sarisia/mikanos-devcontainer/pull/6))
